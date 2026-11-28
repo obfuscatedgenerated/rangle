@@ -1,6 +1,6 @@
 {
-  "time": "2026-11-27T20:59:46.162Z",
-  "count": 239,
+  "time": "2026-11-28T19:50:22.836Z",
+  "count": 240,
   "days": {
     "2026-03-29": {
       "number": 1,
@@ -1194,6 +1194,11 @@
     },
     "2026-11-28": {
       "number": 245,
+      "difficulty": "Medium",
+      "neighbourhood": "medium"
+    },
+    "2026-11-29": {
+      "number": 246,
       "difficulty": "Medium",
       "neighbourhood": "medium"
     }
