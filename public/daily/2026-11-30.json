@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-30",
+  "number": 247,
+  "difficulty": "Medium",
+  "neighbourhood": "large",
+  "puzzle": [
+    {
+      "id": "Q146841",
+      "name": "Ellesmere Island",
+      "value": 196235,
+      "metric": "Area",
+      "description": "part of the Qikiqtaaluk Region of the Canadian territory of Nunavut",
+      "prefix": "",
+      "suffix": " sq km",
+      "unit_hint": "in sq km"
+    },
+    {
+      "id": "Q44294",
+      "name": "Ford Motor Company",
+      "value": 186000,
+      "metric": "Number of Employees",
+      "description": "American multinational automotive company",
+      "prefix": "",
+      "suffix": " employees"
+    },
+    {
+      "id": "Q25475",
+      "name": "Batumi",
+      "value": 235668,
+      "metric": "Population",
+      "description": "second largest city of Georgia",
+      "prefix": "",
+      "suffix": " people"
+    },
+    {
+      "id": "Q13310",
+      "name": "Navajo",
+      "value": 169369,
+      "metric": "Native Speakers",
+      "description": "Athabaskan language of Na-Dené stock spoken in the southwestern United States",
+      "prefix": "",
+      "suffix": " speakers"
+    },
+    {
+      "id": "Q171639",
+      "name": "Ashdod",
+      "value": 220174,
+      "metric": "Population",
+      "description": "city in Israel",
+      "prefix": "",
+      "suffix": " people"
+    }
+  ]
+}
