@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-03",
+  "number": 250,
+  "difficulty": "Medium",
+  "neighbourhood": "small",
+  "puzzle": [
+    {
+      "id": "Q1752151",
+      "name": "Wartortle",
+      "value": 8,
+      "metric": "Pokédex Number",
+      "description": "Pokémon species",
+      "prefix": "#",
+      "suffix": ""
+    },
+    {
+      "id": "Q2905047",
+      "name": "sorghum beer",
+      "value": 3.3,
+      "metric": "Alcohol by Volume",
+      "description": "beer originating in sub-Sahara Africa",
+      "prefix": "",
+      "suffix": "%",
+      "unit_hint": "by approx. percent"
+    },
+    {
+      "id": "Q65120601",
+      "name": "Belgravia",
+      "value": 6,
+      "metric": "Number of Episodes",
+      "description": "American television series",
+      "prefix": "",
+      "suffix": " episodes"
+    },
+    {
+      "id": "Q134899",
+      "name": "Zhigulevskoye",
+      "value": 4,
+      "metric": "Alcohol by Volume",
+      "description": "Russian beer brand",
+      "prefix": "",
+      "suffix": "%",
+      "unit_hint": "by approx. percent"
+    },
+    {
+      "id": "Q123024873",
+      "name": "Supersex",
+      "value": 7,
+      "metric": "Number of Episodes",
+      "description": "Italian television series",
+      "prefix": "",
+      "suffix": " episodes"
+    }
+  ]
+}
