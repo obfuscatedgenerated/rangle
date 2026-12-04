@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-05",
+  "number": 252,
+  "difficulty": "Medium",
+  "neighbourhood": "large",
+  "puzzle": [
+    {
+      "id": "Q174335",
+      "name": "French Civil Aviation University",
+      "value": 3002,
+      "metric": "Student Enrollment",
+      "description": "University of civil aviation",
+      "prefix": "",
+      "suffix": " students"
+    },
+    {
+      "id": "Q10134",
+      "name": "Klingon",
+      "value": 9000,
+      "metric": "Native Speakers",
+      "description": "constructed language created for Star Trek",
+      "prefix": "",
+      "suffix": " speakers"
+    },
+    {
+      "id": "Q49112",
+      "name": "Yale University",
+      "value": 3619,
+      "metric": "Number of Employees",
+      "description": "private university in New Haven, Connecticut",
+      "prefix": "",
+      "suffix": " employees"
+    },
+    {
+      "id": "Q41295",
+      "name": "Basseterre",
+      "value": 12920,
+      "metric": "Population",
+      "description": "capital of Saint Kitts and Nevis",
+      "prefix": "",
+      "suffix": " people"
+    },
+    {
+      "id": "Q13974",
+      "name": "NBC",
+      "value": 7000,
+      "metric": "Number of Employees",
+      "description": "American television and radio network",
+      "prefix": "",
+      "suffix": " employees"
+    }
+  ]
+}
