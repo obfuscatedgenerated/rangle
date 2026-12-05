@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-06",
+  "number": 253,
+  "difficulty": "Medium",
+  "neighbourhood": "small",
+  "puzzle": [
+    {
+      "id": "Q27184760",
+      "name": "İçerde (series)",
+      "value": 39,
+      "metric": "Number of Episodes",
+      "description": "Turkish television series",
+      "prefix": "",
+      "suffix": " episodes"
+    },
+    {
+      "id": "Q2089008",
+      "name": "Nidorino",
+      "value": 33,
+      "metric": "Pokédex Number",
+      "description": "Pokémon species",
+      "prefix": "#",
+      "suffix": ""
+    },
+    {
+      "id": "Q542594",
+      "name": "Angostura bitters",
+      "value": 44.7,
+      "metric": "Alcohol by Volume",
+      "description": "concentrated bitter made of water, alcohol, herbs and spices",
+      "prefix": "",
+      "suffix": "%",
+      "unit_hint": "by approx. percent"
+    },
+    {
+      "id": "Q746127",
+      "name": "Myotis lucifugus",
+      "value": 56,
+      "metric": "Gestation Period",
+      "description": "species of mammal",
+      "prefix": "",
+      "suffix": " days",
+      "unit_hint": "in days"
+    },
+    {
+      "id": "Q962161",
+      "name": "Eureka Seven",
+      "value": 50,
+      "metric": "Number of Episodes",
+      "description": "Japanese anime television series",
+      "prefix": "",
+      "suffix": " episodes"
+    }
+  ]
+}
