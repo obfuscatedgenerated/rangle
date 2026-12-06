@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-07",
+  "number": 254,
+  "difficulty": "Medium",
+  "neighbourhood": "large",
+  "puzzle": [
+    {
+      "id": "Q37156",
+      "name": "IBM",
+      "value": 352600,
+      "metric": "Number of Employees",
+      "description": "American multinational technology company",
+      "prefix": "",
+      "suffix": " employees"
+    },
+    {
+      "id": "Q41483",
+      "name": "The Good, the Bad and the Ugly",
+      "value": 1200000,
+      "metric": "Production Budget",
+      "description": "1966 film directed by Sergio Leone",
+      "prefix": "$",
+      "suffix": "",
+      "unit_hint": "in dollars"
+    },
+    {
+      "id": "Q37158",
+      "name": "Starbucks",
+      "value": 383000,
+      "metric": "Number of Employees",
+      "description": "American multinational coffee company",
+      "prefix": "",
+      "suffix": " employees"
+    },
+    {
+      "id": "Q132689",
+      "name": "Casablanca",
+      "value": 950000,
+      "metric": "Production Budget",
+      "description": "1942 film directed by Michael Curtiz",
+      "prefix": "$",
+      "suffix": "",
+      "unit_hint": "in dollars"
+    },
+    {
+      "id": "Q94797",
+      "name": "Grand Theft Auto IV",
+      "value": 17000000,
+      "metric": "Total Units Sold",
+      "description": "2008 video game",
+      "prefix": "",
+      "suffix": " units",
+      "unit_hint": "approx."
+    }
+  ]
+}
