@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "number": 256,
+  "difficulty": "Medium",
+  "neighbourhood": "large",
+  "puzzle": [
+    {
+      "id": "Q17452",
+      "name": "Grand Theft Auto V",
+      "value": 225000000,
+      "metric": "Total Units Sold",
+      "description": "2013 video game",
+      "prefix": "",
+      "suffix": " units",
+      "unit_hint": "approx."
+    },
+    {
+      "id": "Q25268",
+      "name": "Afroasiatic",
+      "value": 400000000,
+      "metric": "Native Speakers",
+      "description": "large language family of Africa and West Asia",
+      "prefix": "",
+      "suffix": " speakers"
+    },
+    {
+      "id": "Q182153",
+      "name": "Cars",
+      "value": 120000000,
+      "metric": "Production Budget",
+      "description": "2006 animated film directed by John Lasseter",
+      "prefix": "$",
+      "suffix": "",
+      "unit_hint": "in dollars"
+    },
+    {
+      "id": "Q11051",
+      "name": "Hindustani",
+      "value": 490100000,
+      "metric": "Native Speakers",
+      "description": "Indo-Aryan language spoken in South Asia, comprising the two normative forms of Hindi and Urdu",
+      "prefix": "",
+      "suffix": " speakers"
+    },
+    {
+      "id": "Q484442",
+      "name": "Spider-Man",
+      "value": 139000000,
+      "metric": "Production Budget",
+      "description": "2002 film directed by Sam Raimi",
+      "prefix": "$",
+      "suffix": "",
+      "unit_hint": "in dollars"
+    }
+  ]
+}
