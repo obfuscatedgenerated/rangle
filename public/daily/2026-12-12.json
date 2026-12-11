@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-12",
+  "number": 259,
+  "difficulty": "Medium",
+  "neighbourhood": "medium",
+  "puzzle": [
+    {
+      "id": "Q1846",
+      "name": "holmium",
+      "value": 1878,
+      "metric": "Year of Discovery",
+      "description": "chemical element with symbol Ho and atomic number 67",
+      "prefix": "",
+      "suffix": ""
+    },
+    {
+      "id": "Q1100",
+      "name": "tellurium",
+      "value": 1783,
+      "metric": "Year of Discovery",
+      "description": "chemical element with symbol Te and atomic number 52",
+      "prefix": "",
+      "suffix": ""
+    },
+    {
+      "id": "Q1892",
+      "name": "einsteinium",
+      "value": 996,
+      "metric": "Boiling Point",
+      "description": "chemical element with symbol Es and atomic number 99",
+      "prefix": "",
+      "suffix": "°C",
+      "unit_hint": "in Celsius"
+    },
+    {
+      "id": "Q81689",
+      "name": "The Da Vinci Code",
+      "value": 519,
+      "metric": "Number of Pages",
+      "description": "2003 novel by Dan Brown",
+      "prefix": "",
+      "suffix": " pages"
+    },
+    {
+      "id": "Q999",
+      "name": "astatine",
+      "value": 230,
+      "metric": "Boiling Point",
+      "description": "chemical element with symbol At and atomic number 85",
+      "prefix": "",
+      "suffix": "°C",
+      "unit_hint": "in Celsius"
+    }
+  ]
+}
