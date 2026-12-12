@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-13",
+  "number": 260,
+  "difficulty": "Hard",
+  "neighbourhood": "small",
+  "puzzle": [
+    {
+      "id": "Q164150",
+      "name": "Palace of the Parliament",
+      "value": 18,
+      "metric": "Number of Floors",
+      "description": "multi-purpose building in Romania",
+      "prefix": "",
+      "suffix": " floors"
+    },
+    {
+      "id": "Q1289807",
+      "name": "hake",
+      "value": 20,
+      "metric": "Life Expectancy / Maximum Lifespan",
+      "description": "fish, ambiguous vernacular name",
+      "prefix": "",
+      "suffix": " years",
+      "unit_hint": "in years"
+    },
+    {
+      "id": "Q11875337",
+      "name": "Leijona Viina",
+      "value": 32,
+      "metric": "Alcohol by Volume",
+      "description": "Finnish distilled beverage",
+      "prefix": "",
+      "suffix": "%",
+      "unit_hint": "by approx. percent"
+    },
+    {
+      "id": "Q220728",
+      "name": "Flatiron Building",
+      "value": 22,
+      "metric": "Number of Floors",
+      "description": "skyscraper in New York City",
+      "prefix": "",
+      "suffix": " floors"
+    },
+    {
+      "id": "Q117536144",
+      "name": "Blue Lights",
+      "value": 24,
+      "metric": "Number of Episodes",
+      "description": "2023 Northern Irish television series",
+      "prefix": "",
+      "suffix": " episodes"
+    }
+  ]
+}
