@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-14",
+  "number": 261,
+  "difficulty": "Hard",
+  "neighbourhood": "small",
+  "puzzle": [
+    {
+      "id": "Q2633084",
+      "name": "Furret",
+      "value": 162,
+      "metric": "Pokédex Number",
+      "description": "Pokémon species",
+      "prefix": "#",
+      "suffix": ""
+    },
+    {
+      "id": "Q302191",
+      "name": "Seba's short-tailed bat",
+      "value": 118,
+      "metric": "Gestation Period",
+      "description": "species of mammal",
+      "prefix": "",
+      "suffix": " days",
+      "unit_hint": "in days"
+    },
+    {
+      "id": "Q2704958",
+      "name": "Omastar",
+      "value": 139,
+      "metric": "Pokédex Number",
+      "description": "Pokémon species",
+      "prefix": "#",
+      "suffix": ""
+    },
+    {
+      "id": "Q5499716",
+      "name": "Free",
+      "value": 125,
+      "metric": "Tempo",
+      "description": "song by Ultra Naté",
+      "prefix": "",
+      "suffix": " BPM",
+      "unit_hint": "beats per minute"
+    },
+    {
+      "id": "Q839672",
+      "name": "Hemitragus hylocrius",
+      "value": 179,
+      "metric": "Gestation Period",
+      "description": "species of mammal",
+      "prefix": "",
+      "suffix": " days",
+      "unit_hint": "in days"
+    }
+  ]
+}
