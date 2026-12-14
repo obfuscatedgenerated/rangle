@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-15",
+  "number": 262,
+  "difficulty": "Medium",
+  "neighbourhood": "medium",
+  "puzzle": [
+    {
+      "id": "Q1892",
+      "name": "einsteinium",
+      "value": 996,
+      "metric": "Boiling Point",
+      "description": "chemical element with symbol Es and atomic number 99",
+      "prefix": "",
+      "suffix": "°C",
+      "unit_hint": "in Celsius"
+    },
+    {
+      "id": "Q1169",
+      "name": "Lake Michigan",
+      "value": 281,
+      "metric": "Depth",
+      "description": "one of the Great Lakes of North America",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q1396",
+      "name": "europium",
+      "value": 1440,
+      "metric": "Boiling Point",
+      "description": "chemical element with symbol Eu and atomic number 63",
+      "prefix": "",
+      "suffix": "°C",
+      "unit_hint": "in Celsius"
+    },
+    {
+      "id": "Q81689",
+      "name": "The Da Vinci Code",
+      "value": 519,
+      "metric": "Number of Pages",
+      "description": "2003 novel by Dan Brown",
+      "prefix": "",
+      "suffix": " pages"
+    },
+    {
+      "id": "Q4127",
+      "name": "Lake Constance",
+      "value": 251,
+      "metric": "Depth",
+      "description": "lake in Germany, Switzerland and Austria",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    }
+  ]
+}
