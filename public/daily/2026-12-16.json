@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-16",
+  "number": 263,
+  "difficulty": "Hard",
+  "neighbourhood": "medium",
+  "puzzle": [
+    {
+      "id": "Q211516",
+      "name": "Võrtsjärv",
+      "value": 6,
+      "metric": "Depth",
+      "description": "lake in Estonia",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q109858",
+      "name": "Fifth Avenue",
+      "value": 10,
+      "metric": "Length",
+      "description": "north-south avenue in Manhattan, New York",
+      "prefix": "",
+      "suffix": " km",
+      "unit_hint": "in kilometres"
+    },
+    {
+      "id": "Q202905",
+      "name": "Lake Okeechobee",
+      "value": 3,
+      "metric": "Depth",
+      "description": "freshwater lake in the state of Florida, USA",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q320638",
+      "name": "Solar and Heliospheric Observatory",
+      "value": 4,
+      "metric": "Height",
+      "description": "space observatory",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q274106",
+      "name": "Wilkinson Microwave Anisotropy Probe",
+      "value": 5,
+      "metric": "Height",
+      "description": "NASA Cosmic Microwave Background probe launched in 2001",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    }
+  ]
+}
