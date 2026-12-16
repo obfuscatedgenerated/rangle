@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-17",
+  "number": 264,
+  "difficulty": "Easy",
+  "neighbourhood": "large",
+  "puzzle": [
+    {
+      "id": "Q4093",
+      "name": "Glasgow",
+      "value": 3298,
+      "metric": "Area",
+      "description": "city in Scotland, United Kingdom",
+      "prefix": "",
+      "suffix": " sq km",
+      "unit_hint": "in sq km"
+    },
+    {
+      "id": "Q702",
+      "name": "Federated States of Micronesia",
+      "value": 75817,
+      "metric": "Population",
+      "description": "island sovereign state in Oceania",
+      "prefix": "",
+      "suffix": " people"
+    },
+    {
+      "id": "Q23430",
+      "name": "Ulaanbaatar",
+      "value": 4704,
+      "metric": "Area",
+      "description": "capital and largest city of Mongolia",
+      "prefix": "",
+      "suffix": " sq km",
+      "unit_hint": "in sq km"
+    },
+    {
+      "id": "Q763",
+      "name": "Saint Kitts and Nevis",
+      "value": 46922,
+      "metric": "Population",
+      "description": "island sovereign state in the Caribbean Sea",
+      "prefix": "",
+      "suffix": " people"
+    },
+    {
+      "id": "Q95",
+      "name": "Google",
+      "value": 53861,
+      "metric": "Number of Employees",
+      "description": "American multinational technology company, a subsidiary of Alphabet Inc.",
+      "prefix": "",
+      "suffix": " employees"
+    }
+  ]
+}
