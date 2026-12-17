@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-18",
+  "number": 265,
+  "difficulty": "Medium",
+  "neighbourhood": "large",
+  "puzzle": [
+    {
+      "id": "Q28249",
+      "name": "Concord",
+      "value": 43976,
+      "metric": "Population",
+      "description": "capital city of the U.S. state of New Hampshire and county seat of Merrimack County",
+      "prefix": "",
+      "suffix": " people"
+    },
+    {
+      "id": "Q174158",
+      "name": "Hebrew University of Jerusalem",
+      "value": 22000,
+      "metric": "Student Enrollment",
+      "description": "Israeli university in Jerusalem",
+      "prefix": "",
+      "suffix": " students"
+    },
+    {
+      "id": "Q10285",
+      "name": "Colosseum",
+      "value": 65000,
+      "metric": "Maximum Capacity",
+      "description": "ancient Roman amphitheatre, a landmark of Rome, Italy",
+      "prefix": "",
+      "suffix": " people"
+    },
+    {
+      "id": "Q51679",
+      "name": "Saipan",
+      "value": 48220,
+      "metric": "Population",
+      "description": "largest island of the Northern Mariana Islands, United States of America",
+      "prefix": "",
+      "suffix": " people"
+    },
+    {
+      "id": "Q49117",
+      "name": "University of Pennsylvania",
+      "value": 26552,
+      "metric": "Student Enrollment",
+      "description": "private research university in Philadelphia, Pennsylvania, United States",
+      "prefix": "",
+      "suffix": " students"
+    }
+  ]
+}
