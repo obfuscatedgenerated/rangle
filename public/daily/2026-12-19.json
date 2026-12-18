@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-19",
+  "number": 266,
+  "difficulty": "Hard",
+  "neighbourhood": "small",
+  "puzzle": [
+    {
+      "id": "Q56707143",
+      "name": "Alolan Raichu",
+      "value": 26,
+      "metric": "Pokédex Number",
+      "description": "Pokémon species",
+      "prefix": "#",
+      "suffix": ""
+    },
+    {
+      "id": "Q927501",
+      "name": "Iberian midwife toad",
+      "value": 6,
+      "metric": "Life Expectancy / Maximum Lifespan",
+      "description": "species of amphibian",
+      "prefix": "",
+      "suffix": " years",
+      "unit_hint": "in years"
+    },
+    {
+      "id": "Q194151",
+      "name": "Southern brown bandicoot",
+      "value": 14,
+      "metric": "Gestation Period",
+      "description": "species of mammal",
+      "prefix": "",
+      "suffix": " days",
+      "unit_hint": "in days"
+    },
+    {
+      "id": "Q3016829",
+      "name": "Nepenthes clipeata",
+      "value": 10,
+      "metric": "Life Expectancy / Maximum Lifespan",
+      "description": "species of plant",
+      "prefix": "",
+      "suffix": " years",
+      "unit_hint": "in years"
+    },
+    {
+      "id": "Q134083",
+      "name": "Kangaroo Island dunnart",
+      "value": 12,
+      "metric": "Gestation Period",
+      "description": "species of mammal",
+      "prefix": "",
+      "suffix": " days",
+      "unit_hint": "in days"
+    }
+  ]
+}
