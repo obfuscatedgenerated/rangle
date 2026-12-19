@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-20",
+  "number": 267,
+  "difficulty": "Medium",
+  "neighbourhood": "large",
+  "puzzle": [
+    {
+      "id": "Q10285",
+      "name": "Colosseum",
+      "value": 65000,
+      "metric": "Maximum Capacity",
+      "description": "ancient Roman amphitheatre, a landmark of Rome, Italy",
+      "prefix": "",
+      "suffix": " people"
+    },
+    {
+      "id": "Q151510",
+      "name": "Heidelberg University",
+      "value": 28413,
+      "metric": "Student Enrollment",
+      "description": "public research university in Heidelberg, Baden-Württemberg, Germany",
+      "prefix": "",
+      "suffix": " students"
+    },
+    {
+      "id": "Q47099",
+      "name": "Grupo Televisa",
+      "value": 24362,
+      "metric": "Number of Employees",
+      "description": "Mexican entertainment and media conglomerate",
+      "prefix": "",
+      "suffix": " employees"
+    },
+    {
+      "id": "Q11463",
+      "name": "Adobe",
+      "value": 25988,
+      "metric": "Number of Employees",
+      "description": "American multinational computer software company",
+      "prefix": "",
+      "suffix": " employees"
+    },
+    {
+      "id": "Q152838",
+      "name": "University of Göttingen",
+      "value": 31619,
+      "metric": "Student Enrollment",
+      "description": "university in the city of Göttingen, Germany",
+      "prefix": "",
+      "suffix": " students"
+    }
+  ]
+}
