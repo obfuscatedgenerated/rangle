@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-22",
+  "number": 269,
+  "difficulty": "Medium",
+  "neighbourhood": "large",
+  "puzzle": [
+    {
+      "id": "Q596",
+      "name": "Ceres",
+      "value": 446653340,
+      "metric": "Distance from Sun",
+      "description": "dwarf planet in the asteroid belt",
+      "prefix": "",
+      "suffix": " km",
+      "unit_hint": "in kilometres"
+    },
+    {
+      "id": "Q3030",
+      "name": "Vesta",
+      "value": 385136112,
+      "metric": "Distance from Sun",
+      "description": "second largest asteroid of the main asteroid belt",
+      "prefix": "",
+      "suffix": " km",
+      "unit_hint": "in kilometres"
+    },
+    {
+      "id": "Q11051",
+      "name": "Hindustani",
+      "value": 490100000,
+      "metric": "Native Speakers",
+      "description": "Indo-Aryan language spoken in South Asia, comprising the two normative forms of Hindi and Urdu",
+      "prefix": "",
+      "suffix": " speakers"
+    },
+    {
+      "id": "Q23781155",
+      "name": "Avengers: Endgame",
+      "value": 356000000,
+      "metric": "Production Budget",
+      "description": "2019 film directed by Anthony and Joe Russo",
+      "prefix": "$",
+      "suffix": "",
+      "unit_hint": "in dollars"
+    },
+    {
+      "id": "Q9192",
+      "name": "Mandarin",
+      "value": 918000000,
+      "metric": "Native Speakers",
+      "description": "major branch of Chinese spoken across most of northern and southwestern China",
+      "prefix": "",
+      "suffix": " speakers"
+    }
+  ]
+}
