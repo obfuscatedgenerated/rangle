@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-23",
+  "number": 270,
+  "difficulty": "Easy",
+  "neighbourhood": "medium",
+  "puzzle": [
+    {
+      "id": "Q5513",
+      "name": "Lake Baikal",
+      "value": 1642,
+      "metric": "Depth",
+      "description": "freshwater rift lake in southern Siberia, Russia; the greatest mountain lake in Asia and the most voluminous freshwater lake in the world",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q243",
+      "name": "Eiffel Tower",
+      "value": 330,
+      "metric": "Height",
+      "description": "tower located on the Champ de Mars in Paris, France",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q740",
+      "name": "cobalt",
+      "value": 1735,
+      "metric": "Year of Discovery",
+      "description": "chemical element with symbol Co and atomic number 27",
+      "prefix": "",
+      "suffix": ""
+    },
+    {
+      "id": "Q42308",
+      "name": "Kharkiv",
+      "value": 152,
+      "metric": "Elevation above sea level",
+      "description": "capital city of Kharkiv Oblast in eastern Ukraine",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q490",
+      "name": "Milan",
+      "value": 138,
+      "metric": "Elevation above sea level",
+      "description": "Italian commune and capital city of Lombardy",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    }
+  ]
+}
