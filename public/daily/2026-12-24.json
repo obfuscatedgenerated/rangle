@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-24",
+  "number": 271,
+  "difficulty": "Medium",
+  "neighbourhood": "small",
+  "puzzle": [
+    {
+      "id": "Q2905047",
+      "name": "sorghum beer",
+      "value": 3.3,
+      "metric": "Alcohol by Volume",
+      "description": "beer originating in sub-Sahara Africa",
+      "prefix": "",
+      "suffix": "%",
+      "unit_hint": "by approx. percent"
+    },
+    {
+      "id": "Q1428750",
+      "name": "Flight of the Conchords",
+      "value": 2,
+      "metric": "Number of Seasons",
+      "description": "American television sitcom",
+      "prefix": "",
+      "suffix": " seasons"
+    },
+    {
+      "id": "Q134899",
+      "name": "Zhigulevskoye",
+      "value": 4,
+      "metric": "Alcohol by Volume",
+      "description": "Russian beer brand",
+      "prefix": "",
+      "suffix": "%",
+      "unit_hint": "by approx. percent"
+    },
+    {
+      "id": "Q27471",
+      "name": "Regulus ignicapilla",
+      "value": 6,
+      "metric": "Life Expectancy / Maximum Lifespan",
+      "description": "species of bird",
+      "prefix": "",
+      "suffix": " years",
+      "unit_hint": "in years"
+    },
+    {
+      "id": "Q737413",
+      "name": "Greater Horseshoe Bat",
+      "value": 3,
+      "metric": "Life Expectancy / Maximum Lifespan",
+      "description": "species of mammal",
+      "prefix": "",
+      "suffix": " years",
+      "unit_hint": "in years"
+    }
+  ]
+}
