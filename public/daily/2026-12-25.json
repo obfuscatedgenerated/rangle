@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-25",
+  "number": 272,
+  "difficulty": "Easy",
+  "neighbourhood": "medium",
+  "puzzle": [
+    {
+      "id": "Q788",
+      "name": "Arctic Ocean",
+      "value": 5550,
+      "metric": "Depth",
+      "description": "smallest, shallowest, coldest, and northernmost of the world's major oceans",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q676203",
+      "name": "Machu Picchu",
+      "value": 2430,
+      "metric": "Elevation above sea level",
+      "description": "15th-century Inca citadel in the Peruvian Andes and UNESCO World Heritage Site",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q1489",
+      "name": "Mexico City",
+      "value": 2240,
+      "metric": "Elevation above sea level",
+      "description": "capital and largest city of Mexico",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q7354",
+      "name": "Southern Ocean",
+      "value": 7235,
+      "metric": "Depth",
+      "description": "ocean around Antarctica",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q671",
+      "name": "francium",
+      "value": 1939,
+      "metric": "Year of Discovery",
+      "description": "chemical element with symbol Fr and atomic number 87",
+      "prefix": "",
+      "suffix": ""
+    }
+  ]
+}
