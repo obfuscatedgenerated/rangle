@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-27",
+  "number": 274,
+  "difficulty": "Medium",
+  "neighbourhood": "large",
+  "puzzle": [
+    {
+      "id": "Q94797",
+      "name": "Grand Theft Auto IV",
+      "value": 17000000,
+      "metric": "Total Units Sold",
+      "description": "2008 video game",
+      "prefix": "",
+      "suffix": " units",
+      "unit_hint": "approx."
+    },
+    {
+      "id": "Q14799",
+      "name": "Lenovo",
+      "value": 13367000,
+      "metric": "Market Capitalisation",
+      "description": "Chinese multinational technology company established in 1984",
+      "prefix": "$",
+      "suffix": "",
+      "unit_hint": "in dollars"
+    },
+    {
+      "id": "Q109116",
+      "name": "The Great Dictator",
+      "value": 5000000,
+      "metric": "Total Box Office Revenue",
+      "description": "1940 film directed by Charlie Chaplin",
+      "prefix": "$",
+      "suffix": "",
+      "unit_hint": "in dollars"
+    },
+    {
+      "id": "Q48432",
+      "name": "1930 FIFA World Cup",
+      "value": 590549,
+      "metric": "Event Attendance",
+      "description": "1st FIFA World Cup, held in Uruguay",
+      "prefix": "",
+      "suffix": " attendees"
+    },
+    {
+      "id": "Q131591",
+      "name": "1938 FIFA World Cup",
+      "value": 369720,
+      "metric": "Event Attendance",
+      "description": "3rd FIFA World Cup, held in France",
+      "prefix": "",
+      "suffix": " attendees"
+    }
+  ]
+}
