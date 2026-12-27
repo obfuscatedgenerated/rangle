@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-28",
+  "number": 275,
+  "difficulty": "Medium",
+  "neighbourhood": "large",
+  "puzzle": [
+    {
+      "id": "Q31026",
+      "name": "Yaren District",
+      "value": 747,
+      "metric": "Population",
+      "description": "district and de facto capital of Nauru",
+      "prefix": "",
+      "suffix": " people"
+    },
+    {
+      "id": "Q161562",
+      "name": "California Institute of Technology",
+      "value": 2397,
+      "metric": "Student Enrollment",
+      "description": "private research university located in Pasadena, California, USA",
+      "prefix": "",
+      "suffix": " students"
+    },
+    {
+      "id": "Q35224",
+      "name": "Ido",
+      "value": 150,
+      "metric": "Native Speakers",
+      "description": "constructed international auxiliary language",
+      "prefix": "",
+      "suffix": " speakers"
+    },
+    {
+      "id": "Q12245",
+      "name": "Stanley",
+      "value": 2538,
+      "metric": "Population",
+      "description": "capital city of the Falkland Islands, a British Overseas Territory",
+      "prefix": "",
+      "suffix": " people"
+    },
+    {
+      "id": "Q146803",
+      "name": "Lingua Franca Nova",
+      "value": 200,
+      "metric": "Native Speakers",
+      "description": "auxiliary constructed language, originally created by C. George Boeree, and largely based on a Romance substrate partially creolized then modified by some evolutive rules of simplification",
+      "prefix": "",
+      "suffix": " speakers"
+    }
+  ]
+}
