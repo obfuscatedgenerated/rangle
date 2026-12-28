@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-29",
+  "number": 276,
+  "difficulty": "Medium",
+  "neighbourhood": "medium",
+  "puzzle": [
+    {
+      "id": "Q1855",
+      "name": "ytterbium",
+      "value": 1430,
+      "metric": "Boiling Point",
+      "description": "chemical element with symbol Yb and atomic number 70",
+      "prefix": "",
+      "suffix": "°C",
+      "unit_hint": "in Celsius"
+    },
+    {
+      "id": "Q166162",
+      "name": "Lake Onega",
+      "value": 127,
+      "metric": "Depth",
+      "description": "freshwater lake in Russia, second largest in Europe",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q15288",
+      "name": "Lake Ladoga",
+      "value": 230,
+      "metric": "Depth",
+      "description": "freshwater lake in Russia and largest lake entirely in Europe",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q1053",
+      "name": "molybdenum",
+      "value": 1778,
+      "metric": "Year of Discovery",
+      "description": "chemical element with symbol Mo and atomic number 42",
+      "prefix": "",
+      "suffix": ""
+    },
+    {
+      "id": "Q1306",
+      "name": "tennessine",
+      "value": 610,
+      "metric": "Boiling Point",
+      "description": "chemical element with symbol Ts and atomic number 117",
+      "prefix": "",
+      "suffix": "°C",
+      "unit_hint": "in Celsius"
+    }
+  ]
+}
