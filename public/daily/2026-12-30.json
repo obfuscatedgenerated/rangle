@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-30",
+  "number": 277,
+  "difficulty": "Easy",
+  "neighbourhood": "small",
+  "puzzle": [
+    {
+      "id": "Q866368",
+      "name": "Cosmos: A Personal Voyage",
+      "value": 13,
+      "metric": "Number of Episodes",
+      "description": "1980 American documentary television series",
+      "prefix": "",
+      "suffix": " episodes"
+    },
+    {
+      "id": "Q1990905",
+      "name": "Wolverine and the X-Men",
+      "value": 1,
+      "metric": "Number of Seasons",
+      "description": "American animated television series",
+      "prefix": "",
+      "suffix": " seasons"
+    },
+    {
+      "id": "Q212731",
+      "name": "Fawlty Towers",
+      "value": 12,
+      "metric": "Number of Episodes",
+      "description": "1970s BBC television sitcom",
+      "prefix": "",
+      "suffix": " episodes"
+    },
+    {
+      "id": "Q864987",
+      "name": "Corona",
+      "value": 4.5,
+      "metric": "Alcohol by Volume",
+      "description": "branded beverage from Mexico",
+      "prefix": "",
+      "suffix": "%",
+      "unit_hint": "by approx. percent"
+    },
+    {
+      "id": "Q106797829",
+      "name": "One of Us Is Lying",
+      "value": 2,
+      "metric": "Number of Seasons",
+      "description": "2021 American young adult mystery drama",
+      "prefix": "",
+      "suffix": " seasons"
+    }
+  ]
+}
