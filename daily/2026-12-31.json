@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-31",
+  "number": 278,
+  "difficulty": "Medium",
+  "neighbourhood": "small",
+  "puzzle": [
+    {
+      "id": "Q2069801",
+      "name": "Alakazam",
+      "value": 65,
+      "metric": "Pokédex Number",
+      "description": "Pokémon species",
+      "prefix": "#",
+      "suffix": ""
+    },
+    {
+      "id": "Q1913223",
+      "name": "Already Gone",
+      "value": 74,
+      "metric": "Tempo",
+      "description": "song by Kelly Clarkson",
+      "prefix": "",
+      "suffix": " BPM",
+      "unit_hint": "beats per minute"
+    },
+    {
+      "id": "Q14661781",
+      "name": "Wrecking Ball",
+      "value": 60,
+      "metric": "Tempo",
+      "description": "2013 song by Miley Cyrus",
+      "prefix": "",
+      "suffix": " BPM",
+      "unit_hint": "beats per minute"
+    },
+    {
+      "id": "Q11109038",
+      "name": "Persian",
+      "value": 53,
+      "metric": "Pokédex Number",
+      "description": "Pokémon species",
+      "prefix": "#",
+      "suffix": ""
+    },
+    {
+      "id": "Q542594",
+      "name": "Angostura bitters",
+      "value": 44.7,
+      "metric": "Alcohol by Volume",
+      "description": "concentrated bitter made of water, alcohol, herbs and spices",
+      "prefix": "",
+      "suffix": "%",
+      "unit_hint": "by approx. percent"
+    }
+  ]
+}
