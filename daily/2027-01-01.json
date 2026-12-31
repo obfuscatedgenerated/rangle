@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-01",
+  "number": 279,
+  "difficulty": "Medium",
+  "neighbourhood": "medium",
+  "puzzle": [
+    {
+      "id": "Q4127",
+      "name": "Lake Constance",
+      "value": 251,
+      "metric": "Depth",
+      "description": "lake in Germany, Switzerland and Austria",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q1306",
+      "name": "tennessine",
+      "value": 610,
+      "metric": "Boiling Point",
+      "description": "chemical element with symbol Ts and atomic number 117",
+      "prefix": "",
+      "suffix": "°C",
+      "unit_hint": "in Celsius"
+    },
+    {
+      "id": "Q49650",
+      "name": "Loch Ness",
+      "value": 272,
+      "metric": "Depth",
+      "description": "lake in Highland, Scotland, UK, outflows via Loch Dochfour to the River Ness and Caledonian Canal",
+      "prefix": "",
+      "suffix": " m",
+      "unit_hint": "in metres"
+    },
+    {
+      "id": "Q1892",
+      "name": "einsteinium",
+      "value": 996,
+      "metric": "Boiling Point",
+      "description": "chemical element with symbol Es and atomic number 99",
+      "prefix": "",
+      "suffix": "°C",
+      "unit_hint": "in Celsius"
+    },
+    {
+      "id": "Q81689",
+      "name": "The Da Vinci Code",
+      "value": 519,
+      "metric": "Number of Pages",
+      "description": "2003 novel by Dan Brown",
+      "prefix": "",
+      "suffix": " pages"
+    }
+  ]
+}
